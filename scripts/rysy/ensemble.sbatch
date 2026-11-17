@@ -20,5 +20,8 @@ python -u scripts/ensemble.py csi300 \
     "pool100=$P/pools_poolsize/pool100_seed?_*_steps_pool.json" \
     "pool20_50_100=$P/pools/seed?_301056_steps_pool.json,$P/pools_poolsize/pool50_*,$P/pools_poolsize/pool100_*" \
     "transformer=$P/pools_transformer/seed?_*_steps_pool.json" \
-    "lstm_fix=$P/pools_fix/seed?_*_steps_pool.json"
-python -u scripts/ensemble.py csi500 "csi500_pool20=$P/pools_csi500/seed?_*_steps_pool.json"
+    "lstm_fix=$P/pools_fix/seed?_*_steps_pool.json" \
+    "transformer_pool100=$P/pools_transformer_p100/seed?_*_steps_pool.json"
+python -u scripts/ensemble.py csi500 \
+    "csi500_pool20=$P/pools_csi500/seed?_*_steps_pool.json" \
+    "csi500_pool100=$P/pools_csi500_p100/seed?_*_steps_pool.json"

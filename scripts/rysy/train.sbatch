@@ -32,8 +32,12 @@ SEED=$SLURM_ARRAY_TASK_ID
 declare -A TOTAL=([10]=250000 [20]=300000 [50]=350000 [100]=400000)
 TARGET=${STEPS:-${TOTAL[$POOL]}}
 
-latest=$(ls out/results/${INDEX}_${POOL}_${SEED}_*_rl${RUN_TAG:+_$RUN_TAG}/*_steps_pool.json 2>/dev/null \
-         | awk -F/ '{n=$NF; sub(/_steps_pool.json/, "", n); z=$0; sub(/_pool.json$/, ".zip", z); print n, z}' | sort -n | tail -1 || true)
+RUN_DIRS="out/results/${INDEX}_${POOL}_${SEED}_*_rl${RUN_TAG:+_$RUN_TAG}"
+# Resume from the newest step that has both a pool and a checkpoint (a run killed while saving,
+# or one whose old checkpoints were pruned, can have pools without checkpoints)
+latest=$(ls $RUN_DIRS/*_steps_pool.json 2>/dev/null \
+         | awk -F/ '{n=$NF; sub(/_steps_pool.json/, "", n); z=$0; sub(/_pool.json$/, ".zip", z); print n, z}' \
+         | while read -r n z; do [ -f "$z" ] && echo "$n $z"; done | sort -n | tail -1 || true)
 DONE=0
 if [ -n "$latest" ]; then
     DONE=${latest%% *}
@@ -55,6 +59,19 @@ resubmit() {
 }
 trap resubmit USR1
 
+# Rysy limits the number of files per user (about 276k, and the Qlib data and conda take most
+# of it), so keep only the two newest checkpoints of this run; every pool file is kept.
+prune() {
+    for d in $RUN_DIRS/; do
+        [ -d "$d" ] || continue
+        ls "$d" | grep -E '^[0-9]+_steps\.zip$' | sort -n | head -n -2 | sed "s|^|$d|" | xargs -r rm -f || true
+    done
+}
+(while sleep 600; do prune; done) &
+PRUNER=$!
+trap 'kill "$PRUNER" 2>/dev/null || true' EXIT
+
 python -u -m scripts.rl --instruments "$INDEX" --pool_capacity "$POOL" --random_seeds "$SEED" --steps "$REMAINING" &
 PID=$!
 wait "$PID"
+prune
