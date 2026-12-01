@@ -12,7 +12,7 @@
 #SBATCH -p gpu
 #SBATCH --gres=gpu:1
 #SBATCH -c 1
-#SBATCH --mem=8G
+#SBATCH --mem=32G
 #SBATCH -t 2-00:00:00
 #SBATCH --signal=B:USR1@600
 #SBATCH -o logs/%x_%A_%a.log

@@ -4,6 +4,7 @@
 #   1. rysy_tick.sh: pin pending jobs to our nodes with a free GPU, warn near the file quota.
 #   2. Copy each finished seed's final pool into the pools_csi500_* folders and pack its
 #      intermediate pools into one tarball (file quota).
+#   2b. Restart seeds whose job died without a final pool (at most 3 times each).
 #   3. Once (marker files in results/autopilot): CSI300 backtest with 20 seeds per policy and
 #      other top-k / drop-n settings.
 #   4. When all 20 seeds of both policies are in: 20-seed scoring, paired test and CSI500 backtest.
@@ -45,11 +46,27 @@ for tag in lstm tf; do
   done
 done
 
+# 2b. resume seeds whose job died (time limit, OOM, node failure) without a final pool; at most
+#     3 restarts per seed. Training resumes from the latest checkpoint.
+queued=$(squeue -u $USER -h -r -o "%j %K")
+for tag in lstm tf; do
+  if [ $tag = tf ]; then dest=$P/pools_csi500_transformer_p100; name=ag-c5tf100; env="RUN_TAG=tf ALPHAGEN_POLICY=transformer ALPHAGEN_OBS_OFFSET=1"
+  else dest=$P/pools_csi500_p100; name=ag-c5lstm100; env=""; fi
+  for s in $(seq 0 19); do
+    [ -e $dest/seed${s}_401408_steps_pool.json ] && continue
+    echo "$queued" | grep -qx "$name $s" && continue
+    n=$(grep -c "^$tag $s\$" $A/restarts 2>/dev/null)
+    [ "${n:-0}" -ge 3 ] && continue
+    id=$(env INDEX=csi500 POOL=100 $env sbatch --parsable -J $name --array=$s train.sbatch) \
+      && echo "$tag $s" >> $A/restarts && log "restarted csi500 $tag seed $s (no final pool, no job) as $id"
+  done
+done
+
 HDR='#!/bin/bash
 #SBATCH -A g107-2971
 #SBATCH -p gpu
 #SBATCH -c 4
-#SBATCH --mem=48G
+#SBATCH --mem=128G
 #SBATCH -t 2-00:00:00
 #SBATCH -o logs/%x_%j.log
 set -uo pipefail
