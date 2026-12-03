@@ -1,0 +1,68 @@
+2026-11-28 22:24:00 collected csi500 lstm seed 13 from out/results/csi500_100_13_20261126103336_rl
+2026-11-28 22:24:03 packed 195 intermediate pools in out/results/csi500_100_13_20261126103336_rl
+2026-11-28 22:24:03 collected csi500 lstm seed 15 from out/results/csi500_100_15_20261127093838_rl
+2026-11-28 22:24:06 packed 195 intermediate pools in out/results/csi500_100_15_20261127093838_rl
+2026-11-28 22:24:06 collected csi500 tf seed 10 from out/results/csi500_100_10_20261128092521_rl_tf
+2026-11-28 22:24:06 packed 15 intermediate pools in out/results/csi500_100_10_20261128092521_rl_tf
+2026-11-28 22:24:06 collected csi500 tf seed 11 from out/results/csi500_100_11_20261128093628_rl_tf
+2026-11-28 22:24:06 packed 13 intermediate pools in out/results/csi500_100_11_20261128093628_rl_tf
+2026-11-28 22:24:06 collected csi500 tf seed 13 from out/results/csi500_100_13_20261126100916_rl_tf
+2026-11-28 22:24:09 packed 195 intermediate pools in out/results/csi500_100_13_20261126100916_rl_tf
+2026-11-28 22:24:09 collected csi500 tf seed 14 from out/results/csi500_100_14_20261126100915_rl_tf
+2026-11-28 22:24:12 packed 195 intermediate pools in out/results/csi500_100_14_20261126100915_rl_tf
+2026-11-28 22:24:12 collected csi500 tf seed 15 from out/results/csi500_100_15_20261126101051_rl_tf
+2026-11-28 22:24:15 packed 195 intermediate pools in out/results/csi500_100_15_20261126101051_rl_tf
+2026-11-28 22:24:15 submitted CSI300 backtests as job 217865
+2026-11-28 22:24:15 CSI500 final pools: LSTM 12/20, Transformer 15/20
+2026-11-29 01:25:05 collected csi500 lstm seed 14 from out/results/csi500_100_14_20261127081426_rl
+2026-11-29 01:25:08 packed 195 intermediate pools in out/results/csi500_100_14_20261127081426_rl
+2026-11-29 01:25:08 CSI500 final pools: LSTM 13/20, Transformer 15/20
+2026-11-29 02:37:07 CSI300 backtests (20 seeds, 5 settings) finished: results/backtest_20seeds
+2026-11-29 14:30:36 collected csi500 tf seed 12 from out/results/csi500_100_12_20261129085335_rl_tf
+2026-11-29 14:30:36 packed 14 intermediate pools in out/results/csi500_100_12_20261129085335_rl_tf
+2026-11-29 14:30:36 CSI500 final pools: LSTM 13/20, Transformer 16/20
+2026-11-29 22:02:38 collected csi500 tf seed 16 from out/results/csi500_100_16_20261128221847_rl_tf
+2026-11-29 22:02:40 packed 195 intermediate pools in out/results/csi500_100_16_20261128221847_rl_tf
+2026-11-29 22:02:40 CSI500 final pools: LSTM 13/20, Transformer 17/20
+2026-11-30 06:36:34 collected csi500 tf seed 17 from out/results/csi500_100_17_20261128221847_rl_tf
+2026-11-30 06:36:37 packed 195 intermediate pools in out/results/csi500_100_17_20261128221847_rl_tf
+2026-11-30 06:36:37 CSI500 final pools: LSTM 13/20, Transformer 18/20
+2026-11-30 14:41:13 collected csi500 lstm seed 10 from out/results/csi500_100_10_20261130091426_rl
+2026-11-30 14:41:13 packed 25 intermediate pools in out/results/csi500_100_10_20261130091426_rl
+2026-11-30 14:41:13 CSI500 final pools: LSTM 14/20, Transformer 18/20
+2026-12-01 11:23:15 CSI300 backtests (20 seeds, 5 settings) finished: results/backtest_20seeds
+2026-12-01 12:44:28 restarted csi500 lstm seed 18 (no final pool, no job) as 218173
+2026-12-01 13:44:57 collected csi500 lstm seed 11 from out/results/csi500_100_11_20261201103552_rl
+2026-12-01 13:44:57 packed 19 intermediate pools in out/results/csi500_100_11_20261201103552_rl
+2026-12-01 13:44:57 CSI500 final pools: LSTM 15/20, Transformer 18/20
+2026-12-02 14:33:54 collected csi500 lstm seed 12 from out/results/csi500_100_12_20261201103552_rl
+2026-12-02 14:33:55 packed 114 intermediate pools in out/results/csi500_100_12_20261201103552_rl
+2026-12-02 14:33:55 collected csi500 lstm seed 16 from out/results/csi500_100_16_20261201103552_rl
+2026-12-02 14:33:57 packed 152 intermediate pools in out/results/csi500_100_16_20261201103552_rl
+2026-12-02 14:33:57 collected csi500 lstm seed 18 from out/results/csi500_100_18_20261201124456_rl
+2026-12-02 14:33:58 packed 58 intermediate pools in out/results/csi500_100_18_20261201124456_rl
+2026-12-02 14:33:58 collected csi500 tf seed 19 from out/results/csi500_100_19_20261201103552_rl_tf
+2026-12-02 14:33:59 packed 106 intermediate pools in out/results/csi500_100_19_20261201103552_rl_tf
+2026-12-02 14:33:59 CSI500 final pools: LSTM 18/20, Transformer 19/20
+2026-12-02 22:09:35 collected csi500 lstm seed 19 from out/results/csi500_100_19_20261201103552_rl
+2026-12-02 22:09:37 packed 150 intermediate pools in out/results/csi500_100_19_20261201103552_rl
+2026-12-02 22:09:37 CSI500 final pools: LSTM 19/20, Transformer 19/20
+2026-12-03 02:11:49 collected csi500 lstm seed 17 from out/results/csi500_100_17_20261201103552_rl
+2026-12-03 02:11:51 packed 159 intermediate pools in out/results/csi500_100_17_20261201103552_rl
+2026-12-03 02:11:51 CSI500 final pools: LSTM 20/20, Transformer 19/20
+2026-12-03 10:14:51 collected csi500 tf seed 18 from out/results/csi500_100_18_20261201103552_rl_tf
+2026-12-03 10:14:53 packed 143 intermediate pools in out/results/csi500_100_18_20261201103552_rl_tf
+2026-12-03 10:14:53 CSI500 final pools: LSTM 20/20, Transformer 20/20
+2026-12-03 10:14:53 all 40 CSI500 pools in; submitted scoring, paired test and backtest as job 218413
+== CSI500 20 seeds: MEAN / ENSEMBLE (test)
+== csi500_lstm_20: 20 pools
+  test MEAN OF SEEDS  IC 0.0394  RankIC 0.0531   BEST SEED IC 0.0489
+  test ENSEMBLE       IC 0.0456  RankIC 0.0614
+== csi500_transformer_20: 20 pools
+  test MEAN OF SEEDS  IC 0.0430  RankIC 0.0531   BEST SEED IC 0.0536
+  test ENSEMBLE       IC 0.0503  RankIC 0.0602
+csi500_transformer_20 vs csi500_lstm_20: 20 matched seeds
+  IC     A 0.0430  B 0.0394  diff +0.0036  95% CI [-0.0012, +0.0085]  t-test p 0.135  Wilcoxon p 0.177  A higher on 13/20
+  RankIC A 0.0531  B 0.0531  diff +0.0000  95% CI [-0.0058, +0.0059]  t-test p 0.990  Wilcoxon p 0.898  A higher on 9/20
+2026-12-03 11:07:58 CSI500 backtest finished: results/backtest_20seeds
+2026-12-03 11:15:36 all done, autopilot stopping

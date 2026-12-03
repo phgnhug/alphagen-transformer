@@ -1,0 +1,92 @@
+
+== csi500_lstm_20: 20 pools
+  valid seed0_401408_steps_pool.json               IC 0.0193  RankIC 0.0131
+  valid seed10_401408_steps_pool.json              IC 0.0132  RankIC 0.0119
+  valid seed11_401408_steps_pool.json              IC 0.0143  RankIC 0.0209
+  valid seed12_401408_steps_pool.json              IC 0.0420  RankIC 0.0395
+  valid seed13_401408_steps_pool.json              IC 0.0335  RankIC 0.0377
+  valid seed14_401408_steps_pool.json              IC 0.0179  RankIC 0.0182
+  valid seed15_401408_steps_pool.json              IC 0.0250  RankIC 0.0248
+  valid seed16_401408_steps_pool.json              IC 0.0310  RankIC 0.0234
+  valid seed17_401408_steps_pool.json              IC 0.0244  RankIC 0.0305
+  valid seed18_401408_steps_pool.json              IC 0.0321  RankIC 0.0179
+  valid seed19_401408_steps_pool.json              IC 0.0147  RankIC 0.0163
+  valid seed1_401408_steps_pool.json               IC 0.0268  RankIC 0.0266
+  valid seed2_401408_steps_pool.json               IC 0.0339  RankIC 0.0256
+  valid seed3_401408_steps_pool.json               IC 0.0158  RankIC 0.0161
+  valid seed4_401408_steps_pool.json               IC 0.0118  RankIC 0.0159
+  valid seed5_401408_steps_pool.json               IC 0.0160  RankIC 0.0090
+  valid seed6_401408_steps_pool.json               IC 0.0169  RankIC 0.0177
+  valid seed7_401408_steps_pool.json               IC 0.0290  RankIC 0.0313
+  valid seed8_401408_steps_pool.json               IC 0.0295  RankIC 0.0198
+  valid seed9_401408_steps_pool.json               IC 0.0133  RankIC 0.0096
+  valid MEAN OF SEEDS  IC 0.0230  RankIC 0.0213   BEST SEED IC 0.0420
+  valid ENSEMBLE       IC 0.0256  RankIC 0.0229
+  test seed0_401408_steps_pool.json               IC 0.0357  RankIC 0.0526
+  test seed10_401408_steps_pool.json              IC 0.0300  RankIC 0.0390
+  test seed11_401408_steps_pool.json              IC 0.0416  RankIC 0.0512
+  test seed12_401408_steps_pool.json              IC 0.0423  RankIC 0.0675
+  test seed13_401408_steps_pool.json              IC 0.0424  RankIC 0.0608
+  test seed14_401408_steps_pool.json              IC 0.0422  RankIC 0.0500
+  test seed15_401408_steps_pool.json              IC 0.0489  RankIC 0.0588
+  test seed16_401408_steps_pool.json              IC 0.0389  RankIC 0.0454
+  test seed17_401408_steps_pool.json              IC 0.0426  RankIC 0.0648
+  test seed18_401408_steps_pool.json              IC 0.0412  RankIC 0.0553
+  test seed19_401408_steps_pool.json              IC 0.0432  RankIC 0.0569
+  test seed1_401408_steps_pool.json               IC 0.0419  RankIC 0.0604
+  test seed2_401408_steps_pool.json               IC 0.0425  RankIC 0.0524
+  test seed3_401408_steps_pool.json               IC 0.0427  RankIC 0.0531
+  test seed4_401408_steps_pool.json               IC 0.0252  RankIC 0.0393
+  test seed5_401408_steps_pool.json               IC 0.0480  RankIC 0.0581
+  test seed6_401408_steps_pool.json               IC 0.0370  RankIC 0.0515
+  test seed7_401408_steps_pool.json               IC 0.0248  RankIC 0.0408
+  test seed8_401408_steps_pool.json               IC 0.0450  RankIC 0.0590
+  test seed9_401408_steps_pool.json               IC 0.0317  RankIC 0.0444
+  test MEAN OF SEEDS  IC 0.0394  RankIC 0.0531   BEST SEED IC 0.0489
+  test ENSEMBLE       IC 0.0456  RankIC 0.0614
+
+== csi500_transformer_20: 20 pools
+  valid seed0_401408_steps_pool.json               IC 0.0319  RankIC 0.0319
+  valid seed10_401408_steps_pool.json              IC 0.0356  RankIC 0.0409
+  valid seed11_401408_steps_pool.json              IC 0.0199  RankIC 0.0135
+  valid seed12_401408_steps_pool.json              IC 0.0605  RankIC 0.0486
+  valid seed13_401408_steps_pool.json              IC 0.0311  RankIC 0.0213
+  valid seed14_401408_steps_pool.json              IC 0.0370  RankIC 0.0326
+  valid seed15_401408_steps_pool.json              IC 0.0338  RankIC 0.0321
+  valid seed16_401408_steps_pool.json              IC 0.0357  RankIC 0.0366
+  valid seed17_401408_steps_pool.json              IC 0.0510  RankIC 0.0512
+  valid seed18_401408_steps_pool.json              IC 0.0452  RankIC 0.0380
+  valid seed19_401408_steps_pool.json              IC 0.0297  RankIC 0.0278
+  valid seed1_401408_steps_pool.json               IC 0.0009  RankIC -0.0090
+  valid seed2_401408_steps_pool.json               IC 0.0234  RankIC 0.0297
+  valid seed3_401408_steps_pool.json               IC 0.0319  RankIC 0.0312
+  valid seed4_401408_steps_pool.json               IC 0.0287  RankIC 0.0222
+  valid seed5_401408_steps_pool.json               IC 0.0270  RankIC 0.0260
+  valid seed6_401408_steps_pool.json               IC 0.0364  RankIC 0.0378
+  valid seed7_401408_steps_pool.json               IC 0.0218  RankIC 0.0185
+  valid seed8_401408_steps_pool.json               IC 0.0428  RankIC 0.0369
+  valid seed9_401408_steps_pool.json               IC 0.0071  RankIC 0.0042
+  valid MEAN OF SEEDS  IC 0.0316  RankIC 0.0286   BEST SEED IC 0.0605
+  valid ENSEMBLE       IC 0.0352  RankIC 0.0325
+  test seed0_401408_steps_pool.json               IC 0.0536  RankIC 0.0627
+  test seed10_401408_steps_pool.json              IC 0.0508  RankIC 0.0614
+  test seed11_401408_steps_pool.json              IC 0.0283  RankIC 0.0327
+  test seed12_401408_steps_pool.json              IC 0.0445  RankIC 0.0553
+  test seed13_401408_steps_pool.json              IC 0.0341  RankIC 0.0413
+  test seed14_401408_steps_pool.json              IC 0.0378  RankIC 0.0463
+  test seed15_401408_steps_pool.json              IC 0.0431  RankIC 0.0535
+  test seed16_401408_steps_pool.json              IC 0.0404  RankIC 0.0536
+  test seed17_401408_steps_pool.json              IC 0.0453  RankIC 0.0512
+  test seed18_401408_steps_pool.json              IC 0.0510  RankIC 0.0646
+  test seed19_401408_steps_pool.json              IC 0.0482  RankIC 0.0630
+  test seed1_401408_steps_pool.json               IC 0.0323  RankIC 0.0422
+  test seed2_401408_steps_pool.json               IC 0.0441  RankIC 0.0601
+  test seed3_401408_steps_pool.json               IC 0.0429  RankIC 0.0490
+  test seed4_401408_steps_pool.json               IC 0.0488  RankIC 0.0600
+  test seed5_401408_steps_pool.json               IC 0.0424  RankIC 0.0546
+  test seed6_401408_steps_pool.json               IC 0.0485  RankIC 0.0594
+  test seed7_401408_steps_pool.json               IC 0.0404  RankIC 0.0530
+  test seed8_401408_steps_pool.json               IC 0.0436  RankIC 0.0585
+  test seed9_401408_steps_pool.json               IC 0.0405  RankIC 0.0396
+  test MEAN OF SEEDS  IC 0.0430  RankIC 0.0531   BEST SEED IC 0.0536
+  test ENSEMBLE       IC 0.0503  RankIC 0.0602
